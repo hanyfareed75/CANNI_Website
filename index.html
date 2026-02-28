@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cannigrow | أكل طازج صحي للكلاب</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    font-family:'Cairo',sans-serif;
+    background:#ffffff;
+    color:#222;
+    text-align:center;
+}
+
+.hero {
+    background:linear-gradient(135deg,#145a32,#1e8449);
+    color:white;
+    padding:60px 20px;
+}
+
+.hero h1 {
+    font-size:30px;
+    font-weight:900;
+    margin-bottom:15px;
+}
+
+.price {
+    font-size:26px;
+    font-weight:bold;
+    background:#fff;
+    color:#145a32;
+    display:inline-block;
+    padding:10px 20px;
+    border-radius:8px;
+    margin:15px 0;
+}
+
+.btn {
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:15px;
+    transition:0.3s;
+}
+
+.btn:hover {
+    background:#1ebe5d;
+}
+
+section {
+    padding:50px 20px;
+}
+
+.features li {
+    list-style:none;
+    margin:10px 0;
+    font-size:18px;
+}
+
+.social-proof {
+    background:#f4f6f6;
+    padding:40px 20px;
+}
+
+.countdown {
+    font-size:20px;
+    font-weight:bold;
+    color:#c0392b;
+    margin-top:15px;
+}
+
+.badge {
+    background:#e74c3c;
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:14px;
+    display:inline-block;
+    margin-top:10px;
+}
+
+footer {
+    background:#145a32;
+    color:white;
+    padding:20px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>مش كل الأكل ينفع لكلبك 🐶</h1>
+    <p>لو بتدور على نشاط أعلى وصحة أفضل… الحل في الفريش فود</p>
+
+    <div class="price">🔥 30 وجبة بـ 555 جنيه 🔥</div>
+
+    <div class="badge">الكمية محدودة يوميًا</div>
+
+    <div class="countdown" id="countdown"></div>
+
+    <a class="btn" href="https://wa.me/201012345678?text=عايز%20أطلب%20عرض%2030%20وجبة%20بـ%20555" target="_blank">
+        اطلب الآن على واتساب
+    </a>
+</div>
+
+<section>
+    <h2>ليه Cannigrow؟</h2>
+    <ul class="features">
+        <li>✔ مكونات طبيعية 100%</li>
+        <li>✔ بدون مواد حافظة</li>
+        <li>✔ إشراف بيطري كامل</li>
+        <li>✔ محسوب حسب وزن واحتياج الكلب</li>
+        <li>✔ أكثر من 200 كلب بيأكل يوميًا من Cannigrow</li>
+    </ul>
+</section>
+
+<section class="social-proof">
+    <h2>الفرق بيبان من أول أسبوع ✨</h2>
+    <p>نشاط أعلى – هضم أفضل – فرو صحي</p>
+
+    <a class="btn" href="https://wa.me/201012345678?text=عايز%20أطلب%20عرض%2030%20وجبة%20بـ%20555" target="_blank">
+        احجز العرض قبل ما يخلص
+    </a>
+</section>
+
+<footer>
+    © 2026 Cannigrow - Fresh Food for Dogs
+</footer>
+
+<script>
+var countDownDate = new Date().getTime() + (24 * 60 * 60 * 1000);
+
+var x = setInterval(function() {
+    var now = new Date().getTime();
+    var distance = countDownDate - now;
+
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+
+    document.getElementById("countdown").innerHTML =
+    "⏳ ينتهي العرض خلال: " + hours + " ساعة و " + minutes + " دقيقة";
+
+    if (distance < 0) {
+        clearInterval(x);
+        document.getElementById("countdown").innerHTML = "انتهى العرض";
+    }
+}, 1000);
+</script>
+
+</body>
+</html>
